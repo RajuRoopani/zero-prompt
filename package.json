@@ -1,0 +1,27 @@
+{
+  "name": "zero-prompt",
+  "version": "1.0.0",
+  "description": "Stack detector + CLAUDE.md generator for Claude Code. Like create-react-app for your AI coding setup.",
+  "type": "module",
+  "bin": {
+    "zero-prompt": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test src/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "claude-code", "ai-agent", "claude-md", "stack-detector", "developer-tools", "scaffolding"
+  ],
+  "files": ["src/", "templates/"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RajuRoopani/zero-prompt"
+  }
+}

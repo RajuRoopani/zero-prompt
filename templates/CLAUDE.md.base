@@ -1,0 +1,32 @@
+# Project Context
+
+**Project**: {{PROJECT_NAME}}
+**Language**: {{LANGUAGE}}
+**Framework**: {{FRAMEWORK}}
+
+{{EXTRA_CONTEXT}}
+
+## Coding Conventions
+
+{{CODING_CONVENTIONS}}
+
+## Architecture
+
+<!--
+Fill this in with your project's architecture. Suggested sections:
+- High-level description or diagram
+- Key modules and their responsibilities
+- Data flow: how requests come in and go out
+- External services and why they are used
+- Key architectural decisions and why
+-->
+
+(fill this in)
+
+## Do Not Touch
+
+{{DO_NOT_TOUCH}}
+
+## Always Remember
+
+{{ALWAYS_REMEMBER}}
